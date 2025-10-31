@@ -27,5 +27,5 @@ It allows you to **create, open, edit, and save** text files easily with a clean
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/<samriddhsaxena>/text-editor-app.git
+git clone https://github.com/samriddhsaxena/text-editor-app.git
 cd text-editor-app
